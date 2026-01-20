@@ -1,0 +1,37 @@
+import { Mail, MapPin } from "lucide-react";
+import React from "react";
+
+const FooterContact: React.FC = () => {
+  return (
+    <div>
+      <h4 className="text-foreground font-black uppercase text-[11px] tracking-[0.25em] mb-8 flex items-center gap-2">
+        <MapPin className="w-4 h-4 text-primary" /> Sede & Contato
+      </h4>
+      <ul className="space-y-6 text-muted-foreground text-sm">
+        <li className="flex flex-col gap-1">
+          <span className="text-foreground text-xs font-bold uppercase tracking-wider">
+            Reino Unido
+          </span>
+          <span className="leading-relaxed">
+            27 Old Gloucester Street,
+            <br />
+            London, WC1N 3AX, UK
+          </span>
+        </li>
+        <li className="flex flex-col gap-1">
+          <span className="text-foreground text-xs font-bold uppercase tracking-wider">
+            Comunicação
+          </span>
+          <a
+            href="mailto:contact@grupofeg.com"
+            className="hover:text-primary transition-colors flex items-center gap-2"
+          >
+            <Mail className="w-4 h-4" /> contact@grupofeg.com
+          </a>
+        </li>
+      </ul>
+    </div>
+  );
+};
+
+export { FooterContact };
