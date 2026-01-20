@@ -1,4 +1,5 @@
 import { Instagram, Linkedin } from "lucide-react";
+import Image from "next/image";
 import React from "react";
 
 interface FooterBrandProps {
@@ -15,10 +16,12 @@ const FooterBrand: React.FC<FooterBrandProps> = ({ onScrollTop }) => {
           onClick={onScrollTop}
         >
           <div className="w-9 h-9 bg-transparent flex items-center justify-center p-0">
-            <img
+            <Image
               src="https://grupofeg.com/wp-content/uploads/2024/12/Camada_1.svg"
-              alt="FEG Group Icon"
+              alt="Logotipo FEG Group"
               className="w-full h-full object-contain"
+              width={36}
+              height={36}
             />
           </div>
           <span className="text-2xl font-black tracking-tighter uppercase">
@@ -39,12 +42,14 @@ const FooterBrand: React.FC<FooterBrandProps> = ({ onScrollTop }) => {
         <div className="flex gap-4">
           <a
             href="#"
+            aria-label="LinkedIn da FEG Group"
             className="w-11 h-11 rounded-xl glass flex items-center justify-center hover:bg-primary hover:text-primary-foreground transition-all border border-border hover:-translate-y-1"
           >
             <Linkedin className="w-5 h-5" />
           </a>
           <a
             href="#"
+            aria-label="Instagram da FEG Group"
             className="w-11 h-11 rounded-xl glass flex items-center justify-center hover:bg-primary hover:text-primary-foreground transition-all border border-border hover:-translate-y-1"
           >
             <Instagram className="w-5 h-5" />

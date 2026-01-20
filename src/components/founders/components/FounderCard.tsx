@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 export interface IFounder {
   name: string;
   role: string;
@@ -20,10 +22,13 @@ const FounderCard = ({ founder }: FounderCardProps) => {
           style={{ clipPath: "url(#techMask)" }}
         >
           <div className="absolute inset-0 bg-linear-to-t from-primary/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10" />
-          <img
+          <Image
             src={founder.image}
             alt={founder.name}
             className="w-full h-full object-cover grayscale brightness-90 group-hover:grayscale-0 group-hover:brightness-110 group-hover:scale-110 transition-all duration-700 origin-bottom"
+            fill
+            loading="lazy"
+            sizes="(min-width: 1024px) 55vw, 100vw"
           />
         </div>
 

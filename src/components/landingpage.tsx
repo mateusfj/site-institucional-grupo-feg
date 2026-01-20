@@ -1,11 +1,27 @@
-import { Careers } from "./careers/careers";
+import dynamic from "next/dynamic";
 import { Footer } from "./footer/footer";
-import { Founders } from "./founders/founders";
 import { Header } from "./header/header";
 import { Hero } from "./hero/hero";
-import { Marquee } from "./marquee/marquee";
-import { ServiceArea } from "./service-area/service-area";
-import { Strategy } from "./strategy/strategy";
+
+const Marquee = dynamic(() =>
+  import("./marquee/marquee").then((mod) => mod.Marquee),
+);
+
+const ServiceArea = dynamic(() =>
+  import("./service-area/service-area").then((mod) => mod.ServiceArea),
+);
+
+const Strategy = dynamic(() =>
+  import("./strategy/strategy").then((mod) => mod.Strategy),
+);
+
+const Founders = dynamic(() =>
+  import("./founders/founders").then((mod) => mod.Founders),
+);
+
+const Careers = dynamic(() =>
+  import("./careers/careers").then((mod) => mod.Careers),
+);
 
 const LandingPage = () => {
   return (

@@ -28,6 +28,8 @@ const HeaderMobileMenu = ({
       className={`fixed inset-0 z-55 bg-background/95 backdrop-blur-xl transition-transform duration-500 lg:hidden flex flex-col items-center justify-center ${
         open ? "translate-y-0" : "-translate-y-full"
       }`}
+      id="mobile-menu"
+      aria-hidden={!open}
     >
       <nav className="flex flex-col items-center gap-8 text-center">
         {links.map((link) => (

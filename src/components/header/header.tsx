@@ -73,6 +73,13 @@ const Header = () => {
             <button
               type="button"
               className="lg:hidden p-2 text-foreground"
+              aria-label={
+                mobileMenuOpen
+                  ? "Fechar menu de navegação"
+                  : "Abrir menu de navegação"
+              }
+              aria-expanded={mobileMenuOpen}
+              aria-controls="mobile-menu"
               onClick={() => setMobileMenuOpen((open) => !open)}
             >
               {mobileMenuOpen ? (

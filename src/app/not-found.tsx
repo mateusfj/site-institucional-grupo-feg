@@ -14,8 +14,8 @@ const notFound = () => {
           Desculpe, a página que você está procurando não existe ou foi movida.
         </p>
 
-        <Link href="/">
-          <button className="mt-4 cursor-pointer">Voltar para o início</button>
+        <Link href="/" className="mt-4 cursor-pointer">
+          Voltar para o início
         </Link>
       </div>
     </div>

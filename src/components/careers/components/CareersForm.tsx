@@ -61,33 +61,45 @@ const CareersForm = ({ jobs, selectedJob, onJobChange }: CareersFormProps) => {
       </h3>
       <form className="space-y-6" onSubmit={handleSubmit}>
         <div>
-          <label className="block text-xs font-black uppercase tracking-widest text-muted-foreground mb-2">
+          <label
+            htmlFor="career-full-name"
+            className="block text-xs font-black uppercase tracking-widest text-muted-foreground mb-2"
+          >
             Nome Completo
           </label>
           <input
             required
             type="text"
+            id="career-full-name"
             className="w-full bg-card border border-border rounded-xl px-6 py-4 focus:border-primary outline-none transition-colors text-foreground"
             placeholder="Ex: João Silva"
           />
         </div>
         <div>
-          <label className="block text-xs font-black uppercase tracking-widest text-muted-foreground mb-2">
+          <label
+            htmlFor="career-email"
+            className="block text-xs font-black uppercase tracking-widest text-muted-foreground mb-2"
+          >
             E-mail corporativo
           </label>
           <input
             required
             type="email"
+            id="career-email"
             className="w-full bg-card border border-border rounded-xl px-6 py-4 focus:border-primary outline-none transition-colors text-foreground"
             placeholder="joao@empresa.com"
           />
         </div>
         <div className="relative">
-          <label className="block text-xs font-black uppercase tracking-widest text-muted-foreground mb-2">
+          <label
+            htmlFor="career-job-select"
+            className="block text-xs font-black uppercase tracking-widest text-muted-foreground mb-2"
+          >
             Vaga de interesse
           </label>
           <select
             required
+            id="career-job-select"
             className="w-full bg-card border border-border rounded-xl px-6 py-4 focus:border-primary outline-none transition-colors appearance-none text-foreground cursor-pointer"
             value={selectedJob ?? ""}
             onChange={(e) => onJobChange(e.target.value || null)}
