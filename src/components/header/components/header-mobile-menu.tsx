@@ -47,7 +47,7 @@ const HeaderMobileMenu = ({
           onClick={onContactClick}
           className="mt-4 bg-primary text-primary-foreground px-10 py-5 rounded-full font-extrabold uppercase text-xs tracking-widest shadow-2xl"
         >
-          FALE CONOSCO
+          Contact Us
         </button>
       </nav>
     </div>

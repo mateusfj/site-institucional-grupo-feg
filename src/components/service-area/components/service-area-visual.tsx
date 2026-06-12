@@ -55,7 +55,7 @@ const ServiceAreaVisual = () => {
 
       <Image
         src="https://grupofeg.com/wp-content/uploads/2024/12/Mockups-suplementos-768x837-copiar.webp"
-        alt="Produtos nutracêuticos de alta performance"
+        alt="High-performance nutraceutical products"
         className="relative z-10 w-full max-w-[460px] transition-transform hover:scale-105 duration-700 drop-shadow-[0_0_30px_rgba(204,255,0,0.1)]"
         width={768}
         height={837}

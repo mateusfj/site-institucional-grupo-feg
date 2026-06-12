@@ -8,10 +8,10 @@ import { HeaderLogo } from "./components/header-logo";
 import { HeaderMobileMenu } from "./components/header-mobile-menu";
 
 const navLinks = [
-  { name: "Início", href: "#" },
-  { name: "Atuação", href: "#atuacao" },
-  { name: "Sobre Nós", href: "#sobre" },
-  { name: "Carreiras", href: "#vagas" },
+  { name: "Home", href: "#" },
+  { name: "Expertise", href: "#expertise" },
+  { name: "About", href: "#about" },
+  { name: "Leadership", href: "#leadership" },
 ];
 
 const Header = () => {
@@ -75,8 +75,8 @@ const Header = () => {
               className="lg:hidden p-2 text-foreground"
               aria-label={
                 mobileMenuOpen
-                  ? "Fechar menu de navegação"
-                  : "Abrir menu de navegação"
+                  ? "Close navigation menu"
+                  : "Open navigation menu"
               }
               aria-expanded={mobileMenuOpen}
               aria-controls="mobile-menu"

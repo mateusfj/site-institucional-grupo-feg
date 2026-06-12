@@ -15,9 +15,9 @@ const sora = Sora({
 });
 
 export const metadata: Metadata = {
-  title: "Grupo FEG | DRM & Nutracêuticos",
+  title: "FEG Group | DRM & Nutraceuticals",
   description:
-    "Grupo FEG - Especialistas em DRM e Nutracêuticos: Inovação e Qualidade para sua Saúde",
+    "FEG Group - Specialists in Direct Response Marketing and nutraceuticals, combining innovation, performance, and quality.",
 };
 
 export default function RootLayout({
@@ -26,7 +26,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="pt-BR">
+    <html lang="en">
       <body className={`${inter.className} ${sora.className} antialiased`}>
         {children}
       </body>

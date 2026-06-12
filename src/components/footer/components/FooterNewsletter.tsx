@@ -6,22 +6,22 @@ const FooterNewsletter: React.FC = () => {
     <div className="space-y-10">
       <div>
         <h4 className="text-foreground font-black uppercase text-[11px] tracking-[0.25em] mb-6">
-          Insights Semanais
+          Weekly Insights
         </h4>
         <div className="flex bg-card rounded-xl p-1.5 border border-border focus-within:border-primary transition-all group">
           <label htmlFor="footer-email" className="sr-only">
-            Cadastre seu e-mail profissional para receber insights semanais
+            Enter your professional email to receive weekly insights
           </label>
           <input
             id="footer-email"
             type="email"
             className="bg-transparent border-none outline-none px-4 flex-1 text-xs text-foreground placeholder:text-muted-foreground"
-            placeholder="Seu e-mail profissional"
+            placeholder="Your professional email"
           />
           <button
             className="bg-primary text-primary-foreground w-10 h-10 rounded-lg flex items-center justify-center transition-transform shrink-0"
             type="submit"
-            aria-label="Cadastrar e-mail na newsletter"
+            aria-label="Subscribe email to newsletter"
           >
             <Send className="w-4 h-4" />
           </button>
@@ -33,10 +33,10 @@ const FooterNewsletter: React.FC = () => {
           <ShieldCheck className="w-10 h-10 text-primary opacity-50" />
           <div>
             <p className="text-foreground text-[10px] font-black uppercase tracking-[0.15em]">
-              Empresa Verificada
+              Verified Company
             </p>
             <p className="text-muted-foreground text-[9px] font-medium leading-none mt-1">
-              Pronta para Compliance GDPR & ISO
+              Ready for GDPR & ISO compliance
             </p>
           </div>
         </div>

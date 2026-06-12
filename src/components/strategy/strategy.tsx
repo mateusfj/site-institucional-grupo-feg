@@ -4,20 +4,20 @@ import { StrategyHeader } from "./components/StrategyHeader";
 
 const values: Omit<StrategyValue, "index">[] = [
   {
-    title: "Missão",
-    desc: "Suplementos de alta qualidade combinados a estratégias inovadoras de DRM.",
+    title: "Mission",
+    desc: "High-quality supplements combined with innovative DRM strategies.",
     gradient: "from-primary to-[#99CC00]",
     icon: <Target className="w-6 h-6" />,
   },
   {
-    title: "Visão",
-    desc: "Ser a maior empresa de DRM liderada por brasileiros, alcançando US$ 50M em faturamento.",
+    title: "Vision",
+    desc: "To become the largest Brazilian-led DRM company, reaching US$ 50M in revenue.",
     gradient: "from-zinc-100 to-zinc-400",
     icon: <Eye className="w-6 h-6" />,
   },
   {
-    title: "Valores",
-    desc: "Resultados, resiliência, inovação, respeito e lealdade acima de tudo.",
+    title: "Values",
+    desc: "Results, resilience, innovation, respect, and loyalty above all.",
     gradient: "from-zinc-700 to-zinc-500",
     icon: <ShieldCheck className="w-6 h-6" />,
   },
@@ -26,7 +26,7 @@ const values: Omit<StrategyValue, "index">[] = [
 const Strategy = () => {
   return (
     <section
-      id="sobre"
+      id="about"
       className="py-32 bg-background relative overflow-hidden"
     >
       <div className="absolute -left-20 -top-20 w-[400px] h-[400px] opacity-10 pointer-events-none">

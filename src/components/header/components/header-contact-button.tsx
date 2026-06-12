@@ -17,7 +17,7 @@ const HeaderContactButton = ({ scrolled }: HeaderContactButtonProps) => {
           : "bg-foreground/5 border-foreground/10 text-primary hover:bg-primary hover:text-primary-foreground hover:border-primary"
       }`}
     >
-      FALE CONOSCO
+      Contact Us
     </button>
   );
 };

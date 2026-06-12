@@ -9,13 +9,13 @@ const notFound = () => {
           <AlertTriangle className="w-12 h-12" />
         </div>
 
-        <h1 className="text-3xl font-bold">404 - Página não encontrada</h1>
+        <h1 className="text-3xl font-bold">404 - Page not found</h1>
         <p className="text-muted-foreground">
-          Desculpe, a página que você está procurando não existe ou foi movida.
+          Sorry, the page you are looking for does not exist or has been moved.
         </p>
 
         <Link href="/" className="mt-4 cursor-pointer">
-          Voltar para o início
+          Back to home
         </Link>
       </div>
     </div>

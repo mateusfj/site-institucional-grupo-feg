@@ -18,7 +18,7 @@ const FooterBrand: React.FC<FooterBrandProps> = ({ onScrollTop }) => {
           <div className="w-9 h-9 bg-transparent flex items-center justify-center p-0">
             <Image
               src="https://grupofeg.com/wp-content/uploads/2024/12/Camada_1.svg"
-              alt="Logotipo FEG Group"
+              alt="FEG Group logo"
               className="w-full h-full object-contain"
               width={36}
               height={36}
@@ -29,32 +29,9 @@ const FooterBrand: React.FC<FooterBrandProps> = ({ onScrollTop }) => {
           </span>
         </button>
         <p className="text-muted-foreground text-sm leading-relaxed mb-8 pr-4">
-          Líderes globais em Direct Response Marketing e nutracêuticos.
-          Transformamos ofertas de alto valor em negócios exponenciais e
-          sustentáveis.
+          Global leaders in Direct Response Marketing and nutraceuticals. We
+          transform high-value offers into exponential, sustainable businesses.
         </p>
-      </div>
-
-      <div className="space-y-4">
-        <h4 className="text-foreground font-black uppercase text-[10px] tracking-[0.2em]">
-          Conecte-se conosco
-        </h4>
-        <div className="flex gap-4">
-          <a
-            href="#"
-            aria-label="LinkedIn da FEG Group"
-            className="w-11 h-11 rounded-xl glass flex items-center justify-center hover:bg-primary hover:text-primary-foreground transition-all border border-border hover:-translate-y-1"
-          >
-            <Linkedin className="w-5 h-5" />
-          </a>
-          <a
-            href="#"
-            aria-label="Instagram da FEG Group"
-            className="w-11 h-11 rounded-xl glass flex items-center justify-center hover:bg-primary hover:text-primary-foreground transition-all border border-border hover:-translate-y-1"
-          >
-            <Instagram className="w-5 h-5" />
-          </a>
-        </div>
       </div>
     </div>
   );

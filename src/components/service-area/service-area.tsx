@@ -4,7 +4,7 @@ import { ServiceAreaVisual } from "./components/service-area-visual";
 const ServiceArea = () => {
   return (
     <section
-      id="atuacao"
+      id="expertise"
       className="py-32 bg-background relative overflow-hidden"
     >
       <div className="max-w-[1200px] mx-auto px-6 relative z-10">

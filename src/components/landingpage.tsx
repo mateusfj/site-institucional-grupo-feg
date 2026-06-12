@@ -19,8 +19,8 @@ const Founders = dynamic(() =>
   import("./founders/founders").then((mod) => mod.Founders),
 );
 
-const Careers = dynamic(() =>
-  import("./careers/careers").then((mod) => mod.Careers),
+const SmsOptIn = dynamic(() =>
+  import("./sms-opt-in/sms-opt-in").then((mod) => mod.SmsOptIn),
 );
 
 const LandingPage = () => {
@@ -33,7 +33,7 @@ const LandingPage = () => {
         <ServiceArea />
         <Strategy />
         <Founders />
-        <Careers />
+        <SmsOptIn />
       </main>
       <Footer />
     </div>

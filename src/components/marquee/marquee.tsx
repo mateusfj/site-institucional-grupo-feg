@@ -2,10 +2,10 @@ import { MarqueeItem } from "./components/marquee-item";
 
 const Marquee = () => {
   const items = [
-    "MARKETING DE RESPOSTA DIRETA",
-    "IMPACTO GLOBAL",
-    "SAÚDE & TECNOLOGIA",
-    "FOCO EM PERFORMANCE",
+    "DIRECT RESPONSE MARKETING",
+    "GLOBAL IMPACT",
+    "HEALTH & TECHNOLOGY",
+    "PERFORMANCE FOCUS",
   ];
 
   const duplicatedItems = [...items, ...items, ...items];

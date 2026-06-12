@@ -6,13 +6,13 @@ const founders: IFounder[] = [
   {
     name: "Felipe Ferreira",
     role: "CEO & Copy Chief",
-    desc: "Especialista em DRM com formação em Engenharia Mecatrônica (USP) e experiência no Mercado Financeiro.",
+    desc: "DRM specialist with a background in Mechatronics Engineering from USP and experience in the financial market.",
     image: "https://grupofeg.com/wp-content/uploads/2024/12/FGDFGDF.png",
   },
   {
     name: "Guilherme Ferreira",
-    role: "Head de Media Buying",
-    desc: "Estrategista de tráfego pago com formação em Economia pelo Insper, focado em escala e eficiência.",
+    role: "Head of Media Buying",
+    desc: "Paid traffic strategist with a background in Economics from Insper, focused on scale and efficiency.",
     image:
       "https://grupofeg.com/wp-content/uploads/2025/01/Guilherme-Ferreira.png",
   },
@@ -21,7 +21,7 @@ const founders: IFounder[] = [
 const Founders = () => {
   return (
     <section
-      id="sobre"
+      id="leadership"
       className="py-32 bg-background relative overflow-hidden"
     >
       <svg width="0" height="0" className="absolute">

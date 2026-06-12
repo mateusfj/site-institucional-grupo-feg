@@ -20,8 +20,8 @@ const FoundersQuote = () => {
           </svg>
         </div>
         <p className="text-2xl md:text-3xl font-extrabold leading-tight max-w-4xl mx-auto text-foreground tracking-tight normal-case">
-          "Revolucionamos o mercado, transformando ofertas em grandes negócios
-          por meio de dados e criatividade aplicada."
+          &quot;We revolutionize the market by turning offers into major
+          businesses through data and applied creativity.&quot;
         </p>
       </div>
     </div>
