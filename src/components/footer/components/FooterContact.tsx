@@ -10,13 +10,19 @@ const FooterContact: React.FC = () => {
       <ul className="space-y-6 text-muted-foreground text-sm">
         <li className="flex flex-col gap-1">
           <span className="text-foreground text-xs font-bold uppercase tracking-wider">
-            United Kingdom
+            United States
           </span>
           <span className="leading-relaxed">
-            27 Old Gloucester Street,
+            8206 Louisiana Blvd NE STE A,
             <br />
-            London, WC1N 3AX, UK
+            Albuquerque, NM 87113
           </span>
+        </li>
+        <li className="flex flex-col gap-1">
+          <span className="text-foreground text-xs font-bold uppercase tracking-wider">
+            EIN LLC
+          </span>
+          <span className="leading-relaxed">37-2231282</span>
         </li>
         <li className="flex flex-col gap-1">
           <span className="text-foreground text-xs font-bold uppercase tracking-wider">

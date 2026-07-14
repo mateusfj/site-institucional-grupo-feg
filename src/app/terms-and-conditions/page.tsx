@@ -204,9 +204,11 @@ export default function TermsAndConditionsPage() {
                           FEG Group Holding
                         </p>
                         <p className="mt-3 text-sm leading-7 text-muted-foreground">
-                          27 Old Gloucester Street,
+                          EIN LLC: 37-2231282
                           <br />
-                          London, WC1N 3AX, United Kingdom
+                          8206 Louisiana Blvd NE STE A,
+                          <br />
+                          Albuquerque, NM 87113
                         </p>
                       </div>
                     </div>

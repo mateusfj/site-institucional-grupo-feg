@@ -141,7 +141,7 @@ const policySections = [
   {
     title: "10. International Transfers",
     paragraphs: [
-      "FEG Group is based in the United Kingdom and operates with an international business presence. If you access our services from outside the United Kingdom, your data may be transferred and processed in the United Kingdom or other countries that may not have the same level of data protection as your home jurisdiction.",
+      "FEG Group is based in the United States and operates with an international business presence. If you access our services from outside the United States, your data may be transferred and processed in the United States or other countries that may not have the same level of data protection as your home jurisdiction.",
       "We take steps to ensure that your data is treated securely and in accordance with this Privacy Policy.",
     ],
   },
@@ -277,9 +277,11 @@ export default function PrivacyPolicyPage() {
                           FEG Group Holding
                         </p>
                         <p className="mt-3 text-sm leading-7 text-muted-foreground">
-                          27 Old Gloucester Street,
+                          EIN LLC: 37-2231282
                           <br />
-                          London, WC1N 3AX, United Kingdom
+                          8206 Louisiana Blvd NE STE A,
+                          <br />
+                          Albuquerque, NM 87113
                         </p>
                       </div>
                     </div>
